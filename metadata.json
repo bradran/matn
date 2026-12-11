@@ -1,0 +1,6 @@
+{
+  "name": "آوانویس",
+  "description": "تبدیل و ترجمه هوشمند صدا و ویدیو به متن با جمنای و پشتیبانی از اینترنت ضعیف و ۱۰ تم رنگی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

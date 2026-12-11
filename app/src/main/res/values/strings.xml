@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">آوانویس</string>
+    <string name="settings_title">تنظیمات و تم‌ها</string>
+    <string name="target_language_label">زبان خروجی</string>
+    <string name="source_language_label">زبان اصلی</string>
+    <string name="continuous_mode_label">متن پیوسته و ترجمه زنده</string>
+    <string name="start_listening">شروع تبدیل</string>
+    <string name="stop_action">توقف</string>
+    <string name="pick_media_file">انتخاب فایل صدا یا ویدیو</string>
+    <string name="text_size_label">اندازه متن نمایش</string>
+    <string name="status_label">وضعیت</string>
+    <string name="status_ready">آماده</string>
+    <string name="transcripts_title">متن تبدیل‌شده</string>
+    <string name="translated_badge">ترجمه‌شده</string>
+    <string name="transcript_placeholder">متن صدا یا ویدیو اینجا به صورت پیوسته و بدون پاک‌شدن نمایش داده می‌شود.</string>
+    <string name="clear_transcript_desc">پاک کردن متن</string>
+    <string name="copy_transcript_desc">کپی کردن متن</string>
+    <string name="open_settings_desc">باز کردن تنظیمات</string>
+    <string name="back_desc">بازگشت</string>
+</resources>
